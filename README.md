@@ -1,6 +1,6 @@
 # Hi, I am Tolu Akinyele
 
-Aspiring SOC Analyst | Cybersecurity Practitioner
+SOC Analyst (TechBiz-certified) | Building toward Security Engineer
 
 ## About Me
 
@@ -9,8 +9,9 @@ I'm building job-ready skills for an entry-level SOC Analyst role through hands-
 **Background:** TechCrush Cybersecurity Bootcamp, Cohort 6 (completed)
 
 Currently working through:
-- **Networkwalks Cybersecurity Internship** (Batch B084) - offensive track: lab setup, footprinting & reconnaissance, network scanning, password security testing
-- **TechBiz Academy SOC Analyst Internship** - defensive track: traffic analysis, phishing investigation, threat intelligence, SIEM/log-based incident detection
+• **TechBiz Security Academy SOC Analyst Internship (completed, Nov 2026)** - defensive track: incident investigation, Splunk, phishing analysis, Windows log analysis
+• **Networkwalks Cybersecurity Internship (Batch B084)** - offensive track: recon, scanning, password cracking, black-box pentest
+• **Clockwise Capital Security Review Internship (BABS-EV)** - application security testing with Postman
 
 ## What I Am Currently Learning
 
