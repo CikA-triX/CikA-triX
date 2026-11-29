@@ -10,9 +10,9 @@ I'm building job-ready skills for an entry-level SOC Analyst role through hands-
 
 Currently working through:
 
-• **TechBiz Security Academy SOC Analyst Internship (completed, Nov 2026)** - defensive track:     incident investigation, Splunk, phishing analysis, Windows log analysis
-• **Networkwalks Cybersecurity Internship (Batch B084)** - offensive track: recon, scanning,       password cracking, black-box pentest
-• **Clockwise Capital Security Review Internship (BABS-EV)** - application security testing        with Postman
+- **TechBiz Security Academy SOC Analyst Internship (completed, Nov 2026)** - defensive track:     incident investigation, Splunk, phishing analysis, Windows log analysis
+- **Networkwalks Cybersecurity Internship (Batch B084)** - offensive track: recon, scanning,       password cracking, black-box pentest
+- **Clockwise Capital Security Review Internship (BABS-EV)** - application security testing        with Postman
 
 ## What I Am Currently Learning
 
